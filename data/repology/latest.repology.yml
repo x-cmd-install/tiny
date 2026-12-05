@@ -37,6 +37,13 @@
     - cielesti@protonmail.com
   licenses:
     - MIT
+- repo: homebrew
+  srcname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Terminal IRC client
 - repo: alpine_3_23
   subrepo: community
   srcname: tiny
@@ -147,17 +154,6 @@
   summary: Terminal IRC client (documentation)
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: Console IRC client
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - MIT
 - repo: debian_14
   subrepo: forky/main
   srcname: tiny
@@ -200,6 +196,62 @@
     - nilsonfsilva@hotmail.com
   categories:
     - net
+- repo: nix_stable_25_11
+  srcname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Console IRC client
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Console IRC client
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Console IRC client
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Console IRC client
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: tiny
+  visiblename: tiny
+  version: 0.10.0
+  origversion: 0.10.0+git14-bp155.1.26
+  status: outdated
+  summary: Terminal IRC client written in Rust
+  licenses:
+    - (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR MIT OR BSD-2-Clause) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MIT
+  categories:
+    - Unspecified
 - repo: gentoo_ovl_guru
   srcname: net-irc/tiny
   visiblename: net-irc/tiny
@@ -226,13 +278,6 @@
   status: outdated
   categories:
     - dev-lang
-- repo: homebrew
-  srcname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: Terminal IRC client
 - repo: homebrew
   srcname: tiny
   visiblename: tiny
@@ -359,40 +404,6 @@
     - elisp.vim@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_26_05
-  srcname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: Console IRC client
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: nix_unstable
-  srcname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: Console IRC client
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: tiny
-  visiblename: tiny
-  version: 0.10.0
-  origversion: 0.10.0+git14-bp155.1.26
-  status: outdated
-  summary: Terminal IRC client written in Rust
-  licenses:
-    - (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR MIT OR BSD-2-Clause) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MIT
-  categories:
-    - Unspecified
 - repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: tiny
@@ -421,17 +432,6 @@
     - (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR MIT OR BSD-2-Clause) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: tiny
-  binname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-2
-  status: newest
-  summary: A terminal IRC client written in Rust
-  licenses:
-    - MIT
 - repo: raspbian_testing
   subrepo: main
   srcname: tiny
