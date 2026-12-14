@@ -24,16 +24,6 @@ Total: **13,638** lines of code across **78** files in the top 5 languages.
 | Markdown | 0 | 715 | 243 | 6 |
 | Text | 0 | 4,829 | 2,433 | 3 |
 
-## OpenSSF Scorecard
-
-Overall score: **3 / 10**
-
-Lowest-scoring checks:
-
-- **Maintained** (0/10) — 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
-- **Code-Review** (2/10) — Found 8/30 approved changesets -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/osa1/tiny>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 5 | 0 | 1 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last180d | 2026-06-16 | 0 | 0 | 5 | 0 | 1 | 0 |
-| 360d | 2025-12-18 | 0 | 4 | 5 | 0 | 1 | 10 |
-| last720d | 2024-12-23 | 1 | 8 | 5 | 2 | 5 | 24 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 5 | 0 | 1 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last180d | 2026-06-17 | 0 | 0 | 5 | 0 | 1 | 0 |
+| 360d | 2025-12-19 | 0 | 4 | 5 | 0 | 1 | 10 |
+| last720d | 2024-12-24 | 1 | 8 | 5 | 2 | 5 | 24 |
 
 ## Release assets
 
@@ -83,4 +73,4 @@ Install metadata for tiny lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:42:34Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:56:14Z._
