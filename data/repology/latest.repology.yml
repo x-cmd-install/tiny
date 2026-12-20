@@ -1,3 +1,166 @@
+- repo: gentoo_ovl_guru
+  srcname: net-irc/tiny
+  visiblename: net-irc/tiny
+  version: 0.12.0
+  origversion: null
+  status: outdated
+  summary: IRC client written in Rust
+  maintainers:
+    - guru@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD
+    - ISC
+    - openssl
+    - Unicode-DFS-2016
+  categories:
+    - net-irc
+- repo: haikuports_master
+  srcname: dev-lang/tiny
+  visiblename: dev-lang/tiny
+  version: 0.1.01
+  origversion: null
+  status: outdated
+  categories:
+    - dev-lang
+- repo: homebrew
+  srcname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Terminal IRC client
+- repo: alpine_3_22
+  subrepo: community
+  srcname: tiny
+  binname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: 0.13.0-r0
+  status: newest
+  summary: Terminal IRC client written in Rust
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: tiny
+  binname: tiny-doc
+  visiblename: tiny-doc
+  version: 0.13.0
+  origversion: 0.13.0-r0
+  status: newest
+  summary: Terminal IRC client written in Rust (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: tiny
+  binname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: 0.13.0-r0
+  status: newest
+  summary: Terminal IRC client written in Rust
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: tiny
+  binname: tiny-doc
+  visiblename: tiny-doc
+  version: 0.13.0
+  origversion: 0.13.0-r0
+  status: newest
+  summary: Terminal IRC client written in Rust (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: tiny
+  binname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: 0.13.0-r1
+  status: newest
+  summary: Terminal IRC client written in Rust
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: tiny
+  binname: tiny-doc
+  visiblename: tiny-doc
+  version: 0.13.0
+  origversion: 0.13.0-r1
+  status: newest
+  summary: Terminal IRC client written in Rust (documentation)
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: tiny
+  binname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: 0.13.0-r1
+  status: newest
+  summary: Terminal IRC client written in Rust
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: tiny
+  binname: tiny-doc
+  visiblename: tiny-doc
+  version: 0.13.0
+  origversion: 0.13.0-r1
+  status: newest
+  summary: Terminal IRC client written in Rust (documentation)
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: tiny
+  binname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: 0.13.0-r1
+  status: newest
+  summary: Terminal IRC client written in Rust
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: tiny
+  binname: tiny-doc
+  visiblename: tiny-doc
+  version: 0.13.0
+  origversion: 0.13.0-r1
+  status: newest
+  summary: Terminal IRC client written in Rust (documentation)
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: tiny
@@ -7,136 +170,6 @@
   origversion: 0.13.0-2
   status: newest
   summary: A terminal IRC client written in Rust
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: tiny
-  binname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-r0
-  status: newest
-  summary: Terminal IRC client written in Rust
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: tiny
-  binname: tiny-doc
-  visiblename: tiny-doc
-  version: 0.13.0
-  origversion: 0.13.0-r0
-  status: newest
-  summary: Terminal IRC client written in Rust (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: tiny
-  binname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-r0
-  status: newest
-  summary: Terminal IRC client written in Rust
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: tiny
-  binname: tiny-doc
-  visiblename: tiny-doc
-  version: 0.13.0
-  origversion: 0.13.0-r0
-  status: newest
-  summary: Terminal IRC client written in Rust (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: tiny
-  binname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-r1
-  status: newest
-  summary: Terminal IRC client written in Rust
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: tiny
-  binname: tiny-doc
-  visiblename: tiny-doc
-  version: 0.13.0
-  origversion: 0.13.0-r1
-  status: newest
-  summary: Terminal IRC client written in Rust (documentation)
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: tiny
-  binname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-r1
-  status: newest
-  summary: Terminal IRC client written in Rust
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: tiny
-  binname: tiny-doc
-  visiblename: tiny-doc
-  version: 0.13.0
-  origversion: 0.13.0-r1
-  status: newest
-  summary: Terminal IRC client written in Rust (documentation)
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: tiny
-  binname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-r1
-  status: newest
-  summary: Terminal IRC client written in Rust
-  maintainers:
-    - huajingyun@loongson.cn
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: tiny
-  binname: tiny-doc
-  visiblename: tiny-doc
-  version: 0.13.0
-  origversion: 0.13.0-r1
-  status: newest
-  summary: Terminal IRC client written in Rust (documentation)
-  maintainers:
-    - huajingyun@loongson.cn
   licenses:
     - MIT
 - repo: aur
@@ -157,7 +190,7 @@
   binname: tiny
   visiblename: tiny
   version: 0.13.0
-  origversion: 0.13.0-r0
+  origversion: 0.13.0-r1
   status: newest
   summary: Terminal IRC client
   licenses:
@@ -168,7 +201,7 @@
   binname: tiny-doc
   visiblename: tiny-doc
   version: 0.13.0
-  origversion: 0.13.0-r0
+  origversion: 0.13.0-r1
   status: newest
   summary: Terminal IRC client (documentation)
   licenses:
@@ -215,39 +248,6 @@
     - nilsonfsilva@hotmail.com
   categories:
     - net
-- repo: gentoo_ovl_guru
-  srcname: net-irc/tiny
-  visiblename: net-irc/tiny
-  version: 0.12.0
-  origversion: null
-  status: outdated
-  summary: IRC client written in Rust
-  maintainers:
-    - guru@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - ISC
-    - openssl
-    - Unicode-DFS-2016
-  categories:
-    - net-irc
-- repo: haikuports_master
-  srcname: dev-lang/tiny
-  visiblename: dev-lang/tiny
-  version: 0.1.01
-  origversion: null
-  status: outdated
-  categories:
-    - dev-lang
-- repo: homebrew
-  srcname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: Terminal IRC client
 - repo: homebrew
   srcname: tiny
   visiblename: tiny
@@ -451,7 +451,7 @@
     - tiny-debugsource
   visiblename: tiny
   version: 0.13.0
-  origversion: 0.13.0+git5.g2ee969a-2.6
+  origversion: 0.13.0+git5.g2ee969a-2.7
   status: newest
   summary: Terminal IRC client written in Rust
   licenses:
