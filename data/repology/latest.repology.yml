@@ -1,3 +1,17 @@
+- repo: homebrew
+  srcname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Terminal IRC client
+- repo: homebrew
+  srcname: tiny
+  visiblename: tiny
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Terminal IRC client
 - repo: gentoo_ovl_guru
   srcname: net-irc/tiny
   visiblename: net-irc/tiny
@@ -16,21 +30,6 @@
     - Unicode-DFS-2016
   categories:
     - net-irc
-- repo: haikuports_master
-  srcname: dev-lang/tiny
-  visiblename: dev-lang/tiny
-  version: 0.1.01
-  origversion: null
-  status: outdated
-  categories:
-    - dev-lang
-- repo: homebrew
-  srcname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: null
-  status: newest
-  summary: Terminal IRC client
 - repo: alpine_3_22
   subrepo: community
   srcname: tiny
@@ -248,13 +247,14 @@
     - nilsonfsilva@hotmail.com
   categories:
     - net
-- repo: homebrew
-  srcname: tiny
-  visiblename: tiny
-  version: HEAD
+- repo: haikuports_master
+  srcname: dev-lang/tiny
+  visiblename: dev-lang/tiny
+  version: 0.1.01
   origversion: null
-  status: rolling
-  summary: Terminal IRC client
+  status: outdated
+  categories:
+    - dev-lang
 - repo: kali_rolling
   subrepo: main
   srcname: tiny
@@ -500,6 +500,18 @@
     - nilsonfsilva@hotmail.com
   categories:
     - universe/net
+- repo: vaur
+  srcname: tiny-git
+  binname: tiny-git
+  visiblename: tiny-git
+  version: 0.13.0.r0.54fecca
+  origversion: 0.13.0.r0.54fecca-1
+  status: rolling
+  summary: A terminal IRC client written in Rust
+  maintainers:
+    - ralphptorres@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: tiny
