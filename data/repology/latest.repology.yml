@@ -1,18 +1,40 @@
-- repo: homebrew
+- repo: manjaro_testing
+  subrepo: extra
   srcname: tiny
+  binname: tiny
   visiblename: tiny
   version: 0.13.0
-  origversion: null
+  origversion: 0.13.0-2
   status: newest
-  summary: Terminal IRC client
-- repo: homebrew
+  summary: A terminal IRC client written in Rust
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: tiny
+  binname: tiny
   visiblename: tiny
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Terminal IRC client
-- repo: gentoo_ovl_guru
+  version: 0.13.0
+  origversion: 0.13.0-2
+  status: newest
+  summary: A terminal IRC client written in Rust
+  licenses:
+    - MIT
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: tiny
+  binnames:
+    - tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: 0.13.0-2
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - nilsonfsilva@hotmail.com
+  categories:
+    - net
+- repo: liguros_develop
   srcname: net-irc/tiny
   visiblename: net-irc/tiny
   version: 0.12.0
@@ -20,7 +42,7 @@
   status: outdated
   summary: IRC client written in Rust
   maintainers:
-    - guru@gentoo.org
+    - fallback-mnt-liguros@repology
   licenses:
     - MIT
     - Apache-2.0
@@ -119,6 +141,17 @@
   summary: Terminal IRC client written in Rust
   maintainers:
     - huajingyun@loongson.cn
+  licenses:
+    - MIT
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: tiny
+  binname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: 0.13.0-2
+  status: newest
+  summary: A terminal IRC client written in Rust
   licenses:
     - MIT
 - repo: alpine_3_25
@@ -219,20 +252,6 @@
     - nilsonfsilva@hotmail.com
   categories:
     - net
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: tiny
-  binnames:
-    - tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-2
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - nilsonfsilva@hotmail.com
-  categories:
-    - net
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: tiny
@@ -247,6 +266,24 @@
     - nilsonfsilva@hotmail.com
   categories:
     - net
+- repo: gentoo_ovl_guru
+  srcname: net-irc/tiny
+  visiblename: net-irc/tiny
+  version: 0.12.0
+  origversion: null
+  status: outdated
+  summary: IRC client written in Rust
+  maintainers:
+    - guru@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD
+    - ISC
+    - openssl
+    - Unicode-DFS-2016
+  categories:
+    - net-irc
 - repo: haikuports_master
   srcname: dev-lang/tiny
   visiblename: dev-lang/tiny
@@ -255,6 +292,20 @@
   status: outdated
   categories:
     - dev-lang
+- repo: homebrew
+  srcname: tiny
+  visiblename: tiny
+  version: 0.13.0
+  origversion: null
+  status: newest
+  summary: Terminal IRC client
+- repo: homebrew
+  srcname: tiny
+  visiblename: tiny
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Terminal IRC client
 - repo: kali_rolling
   subrepo: main
   srcname: tiny
@@ -287,57 +338,6 @@
     - Unicode-DFS-2016
   categories:
     - net-irc
-- repo: liguros_develop
-  srcname: net-irc/tiny
-  visiblename: net-irc/tiny
-  version: 0.12.0
-  origversion: null
-  status: outdated
-  summary: IRC client written in Rust
-  maintainers:
-    - fallback-mnt-liguros@repology
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - ISC
-    - openssl
-    - Unicode-DFS-2016
-  categories:
-    - net-irc
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: tiny
-  binname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-2
-  status: newest
-  summary: A terminal IRC client written in Rust
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: tiny
-  binname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-2
-  status: newest
-  summary: A terminal IRC client written in Rust
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: tiny
-  binname: tiny
-  visiblename: tiny
-  version: 0.13.0
-  origversion: 0.13.0-2
-  status: newest
-  summary: A terminal IRC client written in Rust
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
   srcname: tiny
   visiblename: tiny
